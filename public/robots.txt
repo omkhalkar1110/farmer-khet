@@ -1,0 +1,13 @@
+# Khet-Seva AI Search Engine Crawling Directives
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /manifest.json
+Allow: /sw.js
+Allow: /sitemap.xml
+
+# Disallow API endpoints from automated search engine indexing
+Disallow: /api/
+
+# Sitemap Location
+Sitemap: /sitemap.xml

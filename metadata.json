@@ -1,0 +1,10 @@
+{
+  "name": "Remix Farming Assistant",
+  "description": "An interactive full-stack AI farming hub featuring offline-mode diagnostics, voice assistant, crop disease detection, satellite health visualizer, smart irrigation predictor, weather advisory, and advanced agricultural sandbox.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

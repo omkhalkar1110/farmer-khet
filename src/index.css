@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Custom agricultural gradients & accent colors */
+  --color-farm-green-50: #f0fdf4;
+  --color-farm-green-100: #dcfce7;
+  --color-farm-green-600: #16a34a;
+  --color-farm-green-700: #15803d;
+  --color-farm-green-800: #166534;
+  --color-farm-green-950: #022c22;
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  background-color: #F2F4F2;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbars for nice panels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+.dark body {
+  background-color: #0f172a;
+  color: #f8fafc;
+}

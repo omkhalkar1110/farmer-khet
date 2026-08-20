@@ -1,0 +1,32 @@
+{
+  "short_name": "Khet-Seva AI",
+  "name": "Khet-Seva AI - Smart Agronomy Assistant",
+  "description": "Offline-ready AI agronomist hub for crop health diagnostics, weather advisories, irrigation management, and mandi price tracking for farmers.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "categories": ["agriculture", "utilities", "productivity"]
+}
